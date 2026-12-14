@@ -67,10 +67,8 @@ https://github.com/RautTushar/internship_Agentic_AI
 <div style="display: flex; align-items: flex-start; align: center">
        <table align="center">
         <tr>
-            <td align="center" width="96">
-                <a href="#macropower-tech">
-                    <img src="https://techstack-generator.vercel.app/python-icon.svg" width="48" height="48" alt="Python" />
-                </a>
+             <td align="center" width="96">
+                <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="GitLab" />
                 <br>Python
             </td>
             <td align="center" width="96">
@@ -86,11 +84,11 @@ https://github.com/RautTushar/internship_Agentic_AI
                 <br>C
             </td>
             <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/js-icon.svg" width="48" height="48" alt="JavaScript" />
+                <img src="https://skillicons.dev/icons?i=Javascript" width="48" height="48" alt="GitLab" />
                 <br>JavaScript
             </td>
-            <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="48" height="48" alt="C++" />
+             <td align="center" width="96">
+                <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="GitLab" />
                 <br>C++
             </td>
       </table>      
@@ -106,7 +104,7 @@ https://github.com/RautTushar/internship_Agentic_AI
         <tr>
             <td align="center" width="96">
                 <a href="#macropower-tech">
-                    <img src="https://techstack-generator.vercel.app/react-icon.svg" width="48" height="48" alt="React" />
+                    <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
                 </a>
                 <br>React
             </td>
@@ -175,7 +173,7 @@ https://github.com/RautTushar/internship_Agentic_AI
             </td>
             <td align="center" width="96">
                 <a href="#macropower-tech">
-                    <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="48" height="48" alt="Python" />
+                    <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Python" />
                 </a>
                 <br>Docker
             </td>
